@@ -30,23 +30,42 @@ Foi desenvolvido como Projeto de Conclusão do Curso Técnico de Informática do
 
 ## Demonstração
 
-<p align="center">
-  <img src="assets/demo/tela_inicial.png" width="80%" alt="Tela inicial do MapsIF">
-  <br>
-  <em>Menu com navegação por blocos e andares</em>
-</p>
+O app tem modo claro e escuro, e as imagens abaixo seguem o tema do seu GitHub.
 
-<p align="center">
-  <img src="assets/demo/tour_360.gif" width="80%" alt="Tour 360° em ambiente do campus">
-  <br>
-  <em>Navegação em ambiente virtual interativo</em>
-</p>
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/readme/escuro-1.webp">
+        <img src="assets/readme/claro-1.webp" width="190" alt="Menu por blocos e andares no MapsIF">
+      </picture>
+      <br><sub>Menu por blocos e andares</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/readme/escuro-2.webp">
+        <img src="assets/readme/claro-2.webp" width="190" alt="Lista de ambientes no MapsIF">
+      </picture>
+      <br><sub>Lista de ambientes</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/readme/escuro-3.webp">
+        <img src="assets/readme/claro-3.webp" width="190" alt="Detalhe do ambiente no MapsIF">
+      </picture>
+      <br><sub>Detalhe do ambiente</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/readme/escuro-4.webp">
+        <img src="assets/readme/claro-4.webp" width="190" alt="Tour 360° no MapsIF">
+      </picture>
+      <br><sub>Tour 360°</sub>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="assets/demo/sobre.png" width="80%" alt="Tela com informações da equipe">
-  <br>
-  <em>Seção com informações da equipe</em>
-</p>
+Quer ver em movimento? O [site do MapsIF](https://macedev-br.github.io/mapsif/#app) tem o vídeo de demonstração do aplicativo.
 
 ## Como instalar
 
