@@ -36,7 +36,7 @@ public class SobreActivity extends AppCompatActivity {
         }
 
         // --- LUCAS EMANUEL ---
-        abrirLink(R.id.btnGithubLucas, "https://github.com/macedo-hub");
+        abrirLink(R.id.btnGithubLucas, "https://github.com/macedev-br");
         abrirLink(R.id.btnLinkedinLucas, "https://www.linkedin.com/in/lucas-nóbrega-866774409?utm_source=share_via&utm_content=profile&utm_medium=member_android");
 
         // --- IASMIM ANAHÍ ---
@@ -48,7 +48,7 @@ public class SobreActivity extends AppCompatActivity {
         abrirLink(R.id.btnLinkedinOrientador, "https://www.linkedin.com/in/alexandrecostapb?utm_source=share_via&utm_content=profile&utm_medium=member_android");
 
         // --- REPOSITÓRIO DO PROJETO ---
-        abrirLink(R.id.cardGithubProjeto, "https://github.com/macedo-hub/mapsif");
+        abrirLink(R.id.cardGithubProjeto, "https://github.com/macedev-br/mapsif");
     }
 
     //abre o link

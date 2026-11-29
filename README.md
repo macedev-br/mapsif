@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://macedo-hub.github.io/mapsif/"><b>Acessar o site</b></a> ·
-  <a href="https://github.com/macedo-hub/mapsif/releases/latest/download/mapsif.apk"><b>Baixar o APK</b></a> ·
-  <a href="https://macedo-hub.github.io/mapsif/pages/como-instalar.html"><b>Como instalar</b></a>
+  <a href="https://macedev-br.github.io/mapsif/"><b>Acessar o site</b></a> ·
+  <a href="https://github.com/macedev-br/mapsif/releases/latest/download/mapsif.apk"><b>Baixar o APK</b></a> ·
+  <a href="https://macedev-br.github.io/mapsif/pages/como-instalar.html"><b>Como instalar</b></a>
 </p>
 
 <p align="center">
@@ -50,19 +50,19 @@ Foi desenvolvido como Projeto de Conclusão do Curso Técnico de Informática do
 
 ## Como instalar
 
-1. [Baixe o APK](https://github.com/macedo-hub/mapsif/releases/latest/download/mapsif.apk) pelo celular Android (versão 8.0 ou superior).
+1. [Baixe o APK](https://github.com/macedev-br/mapsif/releases/latest/download/mapsif.apk) pelo celular Android (versão 8.0 ou superior).
 2. Abra o arquivo e, se o Android pedir, permita a instalação de apps desta fonte.
 3. Toque em **Instalar** (se o Play Protect avisar, escolha *Instalar mesmo assim*).
 4. Abra o MapsIF e comece a explorar.
 
-Passo a passo com imagens: [página de instalação](https://macedo-hub.github.io/mapsif/pages/como-instalar.html). Todas as versões ficam na página de [Releases](https://github.com/macedo-hub/mapsif/releases).
+Passo a passo com imagens: [página de instalação](https://macedev-br.github.io/mapsif/pages/como-instalar.html). Todas as versões ficam na página de [Releases](https://github.com/macedev-br/mapsif/releases).
 
 ## Para desenvolvedores
 
 Clone o repositório e gere o APK de debug:
 
 ```bash
-git clone https://github.com/macedo-hub/mapsif.git
+git clone https://github.com/macedev-br/mapsif.git
 cd mapsif
 ./gradlew assembleDebug  # Gera o APK de debug
 ```
@@ -78,7 +78,7 @@ cd mapsif
 
 ## Sobre o site
 
-O [site do MapsIF](https://macedo-hub.github.io/mapsif/) tem fins educacionais: mostrar na prática como é o aplicativo e ensinar a baixá-lo e usá-lo. Nele você encontra:
+O [site do MapsIF](https://macedev-br.github.io/mapsif/) tem fins educacionais: mostrar na prática como é o aplicativo e ensinar a baixá-lo e usá-lo. Nele você encontra:
 
 - Informações sobre o projeto e sua equipe
 - Demonstração do tour virtual 360°
